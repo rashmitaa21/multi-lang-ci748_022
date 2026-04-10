@@ -1,4 +1,4 @@
-public class Hello {
+public class palindrome022 {
     public static void main(String[] args) {
         String str = "madam";
         String rev = "";
